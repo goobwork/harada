@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0A0A0B"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="rgba(245,244,240,0.12)" stroke-width="4"/>
+  <g transform="translate(116, 116)">
+    <rect x="0" y="0" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="100" y="0" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="200" y="0" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="0" y="100" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="100" y="100" width="80" height="80" rx="12" fill="#C93B2B"/>
+    <rect x="200" y="100" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="0" y="200" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="100" y="200" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+    <rect x="200" y="200" width="80" height="80" rx="12" fill="#1C1C1F" stroke="rgba(245,244,240,0.22)" stroke-width="3"/>
+  </g>
+</svg>
