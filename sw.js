@@ -1,4 +1,4 @@
-const CACHE_NAME = "harada-shell-v1";
+const CACHE_NAME = "harada-shell-v2";
 const ASSETS = [
   "./",
   "./index.html",
